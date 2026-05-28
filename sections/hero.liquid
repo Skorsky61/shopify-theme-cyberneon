@@ -1,0 +1,22 @@
+<section class="hero">
+  <p class="hero-eyebrow">// INITIATING SYSTEM //</p>
+  <h1 class="hero-title">
+    {{ section.settings.title | split: ' ' | first }}
+    <span class="accent">{{ section.settings.title | split: ' ' | last }}</span>
+  </h1>
+  <p class="hero-subtitle">{{ section.settings.subtitle }}</p>
+  <a href="{{ section.settings.button_url }}" class="btn-neon">{{ section.settings.button_label }}</a>
+</section>
+
+{% schema %}
+{
+  "name": "Hero",
+  "settings": [
+    { "type": "text", "id": "title", "label": "Title", "default": "CYBER STORE" },
+    { "type": "text", "id": "subtitle", "label": "Subtitle", "default": "Next-generation products for the digital frontier. Enter the grid." },
+    { "type": "text", "id": "button_label", "label": "Button", "default": "EXPLORE NOW" },
+    { "type": "url", "id": "button_url", "label": "Button URL" }
+  ],
+  "presets": [{ "name": "Hero" }]
+}
+{% endschema %}

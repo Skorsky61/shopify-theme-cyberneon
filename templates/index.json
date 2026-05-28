@@ -1,0 +1,7 @@
+{
+  "sections": {
+    "hero": { "type": "hero", "settings": { "title": "CYBER STORE", "subtitle": "Next-generation products for the digital frontier. Enter the grid.", "button_label": "EXPLORE NOW", "button_url": "/collections/all" } },
+    "products": { "type": "featured-collection", "settings": { "title": "// FEATURED", "heading": "NEW ARRIVALS" } }
+  },
+  "order": ["hero", "products"]
+}

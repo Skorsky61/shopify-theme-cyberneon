@@ -1,0 +1,17 @@
+[
+  {
+    "name": "theme_info",
+    "theme_name": "CyberNeon",
+    "theme_version": "1.0.0",
+    "theme_author": "Skorsky61",
+    "theme_documentation_url": "https://github.com/Skorsky61/shopify-theme-cyberneon",
+    "theme_support_url": "https://github.com/Skorsky61/shopify-theme-cyberneon/issues"
+  },
+  {
+    "name": "Colors",
+    "settings": [
+      { "type": "color", "id": "neon_accent", "label": "Neon Accent Color", "default": "#00ff88" },
+      { "type": "color", "id": "bg_color", "label": "Background Color", "default": "#0a0a0f" }
+    ]
+  }
+]
